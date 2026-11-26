@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bambu Studio to Flashforge 3MF converter — Creator 5 Pro (bambu2ff)</title>
+<meta name="description" content="Free converter for Bambu Studio AMS .3mf projects so Flash Studio or Orca-Flashforge can slice them for the Flashforge Creator 5 Pro four-toolhead printer.">
+<link rel="canonical" href="https://drlatham18.github.io/bambu-studio-flashforge-3mf/">
+<meta property="og:title" content="Bambu Studio to Flashforge 3MF converter (bambu2ff)">
+<meta property="og:description" content="Convert Bambu Studio AMS .3mf files for the Flashforge Creator 5 Pro. Maps colors to four toolheads. Free, local, no account.">
+<style>
+:root{color-scheme:dark;--bg:#121417;--ink:#eef2f6;--muted:#9aa3ad;--gold:#d7a441}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,sans-serif}
+.wrap{width:min(840px,calc(100% - 40px));margin:auto;padding:48px 0 80px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.15}a{color:#8ab4ff}
+.btn{display:inline-block;margin-top:16px;padding:12px 18px;border:1px solid var(--gold);border-radius:8px;text-decoration:none;color:var(--ink)}
+.lede{color:var(--muted);font-size:20px}footer{margin-top:48px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p>BAMBU STUDIO → FLASHFORGE CREATOR 5 PRO</p>
+<h1>Convert AMS .3mf files for a four-toolhead Flashforge.</h1>
+<p class="lede">bambu2ff takes a Bambu Studio or MakerWorld multicolor project and writes a Flash Studio / Orca-Flashforge project for the Creator 5 Pro. Geometry and color painting are kept. Machine settings come from the Flashforge profiles already on your computer.</p>
+<p><a class="btn" href="https://github.com/drlatham18/bambu-studio-flashforge-3mf">Get the source on GitHub</a></p>
+<h2>What it fixes</h2>
+<ul>
+<li>Bambu projects that pin every color to toolhead 1</li>
+<li>Heads 3 and 4 rejected in Flash Studio until 4H presets are installed</li>
+<li>Multi-plate AMS jobs that a toolchanger can print on one plate</li>
+</ul>
+<p>Python 3, Windows or macOS. No account. Vendor profiles are not bundled.</p>
+</main>
+<footer class="wrap">Independent tool. Bambu Lab, Bambu Studio, AMS, Flashforge, Creator 5 Pro, Flash Studio, and OrcaSlicer are trademarks of their owners. Not affiliated with Bambu Lab or Flashforge.</footer>
+</body>
+</html>

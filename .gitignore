@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.3mf
+*.gcode
+
+output/
+artifacts/
+result.json
+.DS_Store
+*.app
